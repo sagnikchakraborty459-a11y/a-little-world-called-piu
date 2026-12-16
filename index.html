@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little World Called Piu ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Georgia,serif;
+ background:linear-gradient(135deg,#ffe4ec,#fff4f5,#fce1ee);
+ color:#704354;
+ text-align:center;
+}
+.container{padding:45px 20px;max-width:650px;margin:auto}
+h1{font-size:36px;color:#c6537a}
+p{line-height:1.8}
+.card{
+ background:#ffffffc9;
+ padding:25px;
+ margin:22px 0;
+ border-radius:22px;
+ box-shadow:0 8px 25px #d78ba522;
+}
+button{
+ border:0;background:#d95e87;color:white;
+ padding:13px 22px;border-radius:30px;
+ font-size:15px;cursor:pointer;
+}
+.hidden{display:none}
+.heart{font-size:35px}
+</style>
+</head>
+<body>
+<div class="container">
+ <div class="heart">💗</div>
+ <h1>A Little World Called Piu</h1>
+ <p>A tiny corner of the internet, made only for you.</p>
+
+ <div class="card">
+  <h2>Hey Piu! 🥹</h2>
+  <p>Janish, tor jonno chotto ekta surprise baniyechi.
+  Welcome to our little world.</p>
+  <button onclick="show('story')">Enter our world 💌</button>
+ </div>
+
+ <div class="card hidden" id="story">
+  <h2>Our Little Story</h2>
+  <p>Ekta chotto conversation theke shuru,
+  ar aste aste tui amar favourite person hoye geli.</p>
+ </div>
+
+ <div class="card">
+  <h2>My 11:11 Wish ✨</h2>
+  <p>Some wishes are special, and you are one of mine.</p>
+ </div>
+
+ <div class="card">
+  <h2>10 Reasons Why You're Special</h2>
+  <p>1. Tor smile</p>
+  <p>2. Tor paglamo</p>
+  <p>3. Tor cute little talks</p>
+  <p>4. Tor presence</p>
+  <p>5. Tor caring nature</p>
+  <p>6. Tor voice</p>
+  <p>7. Tor little surprises</p>
+  <p>8. Tor attitude 😭</p>
+  <p>9. Tor uniqueness</p>
+  <p>10. Simply because you're YOU ❤️</p>
+ </div>
+
+ <div class="card">
+  <h2>A Little Letter For You 💌</h2>
+  <button onclick="show('letter')">Open your letter</button>
+  <p id="letter" class="hidden">
+   Dear Piu, tui amar life-er khub special ekta part.
+   Tor sathe katano chotto chotto moment-gulo amar kache
+   onek precious. Thank you for being you.
+   You're my 11:11 wish. ❤️
+  </p>
+ </div>
+
+ <p>Made with love, just for Piu ❤️</p>
+</div>
+<script>
+function show(id){
+ document.getElementById(id).classList.toggle('hidden');
+}
+</script>
+</body>
+</html>
